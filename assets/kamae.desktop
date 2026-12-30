@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Kamae
+Comment=Manequim 3D para montar poses e exportar referências de desenho
+Exec=kamae
+Terminal=false
+Categories=Graphics;
+StartupWMClass=kamae
